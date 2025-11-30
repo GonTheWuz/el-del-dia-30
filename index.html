@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor de gastos completo</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+</head>
+
+<body>
+    <h1>Gestor de gastos</h1>
+
+    <section id="total">
+        Total: <span id="totalGastos">0</span> €
+    </section>
+
+    <section id="acciones">
+        <button id="guardar">Guardar gastos</button>
+        <button id="cargar">Cargar gastos</button>
+    </section>
+
+    <section id="formulario">
+        <formulario-gasto></formulario-gasto>
+    </section>
+
+    <section id="listado">
+        <h2>Listado de gastos</h2>
+        <div id="contenedor-gastos"></div>
+    </section>
+
+    <script type="module" src="./js/gestionPresupuestoWeb2.js"></script>
+</body>
+
+</html>
