@@ -1,17 +1,24 @@
 {
-    "title": "DWEC - Práctica Gestor de Presupuesto",
+    "title": "DWEC - Práctica Gestor de Presupuesto con API",
     "name": "practica_dwec_gestor_presupuesto",
     "version": "1.0.0",
+    "description": "Práctica de Gestión de Presupuestos con API",
+    "main": "index.js",
+    "type": "module",
     "scripts": {
+        "start": "node index.js",
         "test": "mocha",
         "test1": "mocha test/01_testIntroJSI.js",
         "test2": "mocha test/02_testIntroJSII.js",
         "test3": "mocha test/03_testIntroJSIII.js"
     },
-    "description": "Práctica de Gestión de Presupuestos del módulo de Desarrollo de Web en Entorno Cliente",
-    "license": "GPL-3.0",
     "author": "Pedro Prieto",
-    "type": "module",
+    "license": "GPL-3.0",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.1",
+        "uuid": "^8.3.2"
+    },
     "devDependencies": {
         "chai": "^4.5.0",
         "mocha": "^9.2.2"

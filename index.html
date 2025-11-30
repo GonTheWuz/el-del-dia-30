@@ -10,13 +10,15 @@
 <body>
     <h1>Gestor de gastos</h1>
 
-    <section id="total">
-        Total: <span id="totalGastos">0</span> €
+    <section id="formulario-usuario">
+        <form id="form-usuario">
+            <input type="text" id="usuario" placeholder="Nombre de usuario (usuario1, usuario2...)" required>
+            <button type="submit">Cargar gastos</button>
+        </form>
     </section>
 
-    <section id="acciones">
-        <button id="guardar">Guardar gastos</button>
-        <button id="cargar">Cargar gastos</button>
+    <section id="total">
+        Total: <span id="totalGastos">0</span> €
     </section>
 
     <section id="formulario">
